@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  <title>Frontend Mentor | Interactive pricing component</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="main-container">
+    <header class="header">
+      <img src="images/pattern-circles.svg" alt="background circles" class="header-bg" width="146" height="145" style="pointer-events:none;" />
+      <h1>Simple, traffic-based pricing</h1>
+      <p>Sign-up for our 30-day trial. No credit card required.</p>
+    </header>
+    <main class="pricing-card">
+      <div class="pageviews-row">
+        <span class="pageviews" id="pageviews">100K PAGEVIEWS</span>
+        <span class="price" id="price">$16.00 <span>/ month</span></span>
+      </div>
+      <div class="slider-row">
+        <input type="range" min="1" max="5" value="3" class="slider" id="slider">
+      </div>
+      <div class="billing-row">
+        <span class="billing-label">Monthly Billing</span>
+        <label class="toggle-switch">
+          <input type="checkbox" id="billing-toggle">
+          <span class="toggle-slider"></span>
+        </label>
+        <span class="billing-label">Yearly Billing</span>
+        <span class="discount">25% discount</span>
+      </div>
+      <section class="features">
+        <ul class="features-list">
+          <li><img src="images/icon-check.svg" alt="check"> Unlimited websites</li>
+          <li><img src="images/icon-check.svg" alt="check"> 100% data ownership</li>
+          <li><img src="images/icon-check.svg" alt="check"> Email reports</li>
+        </ul>
+      </section>
+      <button class="cta-btn">Start my trial</button>
+    </main>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
